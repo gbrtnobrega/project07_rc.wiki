@@ -9,10 +9,6 @@ Máquina _guest_:
 Software de virtualização:
 * VirtualBox 7.0.8 [(Link para download)](https://download.virtualbox.org/virtualbox/7.0.8/VirtualBox-7.0.8-156879-Win.exe)
 
-***
-
-# Instalando e configurando uma máquina virtual com Ubuntu Server
-
 Baixe a .iso do Ubuntu Server e o VirtualBox, e siga os passos abaixo.
 
 ## 1. Instalando o VirtualBox
