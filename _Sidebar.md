@@ -1,0 +1,4 @@
+* **[⏩ 1. Instalando e configurando o VirtualBox](https://github.com/Teclaf25/project07_rc/wiki/1.-Instalando-e-configurando-o-VirtualBox)**
+  * **[💻 Softwares e sistemas operacionais utilizados neste guia](https://github.com/Teclaf25/project07_rc/wiki/Instalando-e-configurando-o-VirtualBox/_edit#softwares-e-sistemas-operacionais-utilizados-neste-guia)**
+  * **[⏩ 1.1. Instalando o VirtualBox](https://github.com/Teclaf25/project07_rc/wiki/1.-Instalando-e-configurando-o-VirtualBox#11-instalando-o-virtualbox)**
+  * **[⏩ 1.2. Configuração inicial do VirtualBox](https://github.com/Teclaf25/project07_rc/wiki/1.-Instalando-e-configurando-o-VirtualBox#12-configura%C3%A7%C3%A3o-inicial-do-virtualbox)**
