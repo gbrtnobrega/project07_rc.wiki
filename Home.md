@@ -1,7 +1,7 @@
 <div align="center">
    <h1>Redes de Computadores - Montagem e utilização de um servidor usando Ubuntu Server 22.04.2</h1>
    
-  ![Badge](https://github.com/Teclaf25/project07_rc/blob/main/Assets/Imagem%20de%20capa.jpg))
+  ![Badge](https://github.com/Teclaf25/project07_rc/blob/main/Assets/Imagem%20de%20capa.jpg)
 
 </div>
 
