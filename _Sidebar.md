@@ -1,9 +1,9 @@
-* **[⏩ 1. Instalando e configurando o VirtualBox](https://github.com/Teclaf25/project07_rc/wiki/1.-Instalando-e-configurando-o-VirtualBox)**
-  * **[💻 Pré-requisitos: softwares e sistemas operacionais utilizados neste guia](https://github.com/Teclaf25/project07_rc/wiki/1.-Instalando-e-configurando-o-VirtualBox#pr%C3%A9-requisitos-softwares-e-sistemas-operacionais-utilizados-neste-guia)**
-  * **[⏩ 1.1. Instalando o VirtualBox](https://github.com/Teclaf25/project07_rc/wiki/1.-Instalando-e-configurando-o-VirtualBox#11-instalando-o-virtualbox)**
-  * **[⏩ 1.2. Configuração inicial do VirtualBox](https://github.com/Teclaf25/project07_rc/wiki/1.-Instalando-e-configurando-o-VirtualBox#12-configura%C3%A7%C3%A3o-inicial-do-virtualbox)**
+* **[💻 1. Instalando e configurando o VirtualBox](https://github.com/Teclaf25/project07_rc/wiki/1.-Instalando-e-configurando-o-VirtualBox)**
+  * **[`Pré-requisitos`: softwares e sistemas operacionais utilizados neste guia](https://github.com/Teclaf25/project07_rc/wiki/1.-Instalando-e-configurando-o-VirtualBox#pr%C3%A9-requisitos-softwares-e-sistemas-operacionais-utilizados-neste-guia)**
+  * **[1.1. Instalando o VirtualBox](https://github.com/Teclaf25/project07_rc/wiki/1.-Instalando-e-configurando-o-VirtualBox#11-instalando-o-virtualbox)**
+  * **[1.2. Configuração inicial do VirtualBox](https://github.com/Teclaf25/project07_rc/wiki/1.-Instalando-e-configurando-o-VirtualBox#12-configura%C3%A7%C3%A3o-inicial-do-virtualbox)**
 
 * **[⏩ 2. Configurações extras do VirtualBox e configurações iniciais do Ubuntu Server](https://github.com/Teclaf25/project07_rc/wiki/2.-Configura%C3%A7%C3%B5es-extras-do-VirtualBox-e-configura%C3%A7%C3%B5es-iniciais-do-Ubuntu-Server)**
-  * **[⏩ 2.1. Ajustes da placa de rede](https://github.com/Teclaf25/project07_rc/wiki/2.-Configura%C3%A7%C3%B5es-extras-do-VirtualBox-e-configura%C3%A7%C3%B5es-iniciais-do-Ubuntu-Server#21-ajustes-da-placa-de-rede)**
-  * **[⏩ 2.2. Ajustes da tecla de hospedeiro (opcional)](https://github.com/Teclaf25/project07_rc/wiki/2.-Configura%C3%A7%C3%B5es-extras-do-VirtualBox-e-configura%C3%A7%C3%B5es-iniciais-do-Ubuntu-Server#22-ajustes-da-tecla-de-hospedeiro-opcional)**
-  * **[⏩ 2.3. Configurações iniciais do Ubuntu Server](https://github.com/Teclaf25/project07_rc/wiki/2.-Configura%C3%A7%C3%B5es-extras-do-VirtualBox-e-configura%C3%A7%C3%B5es-iniciais-do-Ubuntu-Server#23-configura%C3%A7%C3%B5es-iniciais-do-ubuntu-server)**
+  * **[2.1. Ajustes da placa de rede](https://github.com/Teclaf25/project07_rc/wiki/2.-Configura%C3%A7%C3%B5es-extras-do-VirtualBox-e-configura%C3%A7%C3%B5es-iniciais-do-Ubuntu-Server#21-ajustes-da-placa-de-rede)**
+  * **[2.2. Ajustes da tecla de hospedeiro (opcional)](https://github.com/Teclaf25/project07_rc/wiki/2.-Configura%C3%A7%C3%B5es-extras-do-VirtualBox-e-configura%C3%A7%C3%B5es-iniciais-do-Ubuntu-Server#22-ajustes-da-tecla-de-hospedeiro-opcional)**
+  * **[2.3. Configurações iniciais do Ubuntu Server](https://github.com/Teclaf25/project07_rc/wiki/2.-Configura%C3%A7%C3%B5es-extras-do-VirtualBox-e-configura%C3%A7%C3%B5es-iniciais-do-Ubuntu-Server#23-configura%C3%A7%C3%B5es-iniciais-do-ubuntu-server)**
